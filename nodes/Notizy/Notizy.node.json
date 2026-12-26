@@ -1,0 +1,19 @@
+{
+	"node": "@notizy/n8n-nodes-notizy.notizy",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Marketing & Content", "Sales"],
+	"alias": ["whatsapp", "messenger", "instagram", "telegram", "live chat", "inbox"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/notizy-id/n8n-nodes-notizy#readme"
+			}
+		],
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/notizy-id/n8n-nodes-notizy#credentials"
+			}
+		]
+	}
+}

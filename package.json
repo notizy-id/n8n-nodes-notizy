@@ -1,0 +1,55 @@
+{
+	"name": "@notizy/n8n-nodes-notizy",
+	"version": "0.1.0",
+	"description": "Official n8n community node for Notizy, the customer messaging inbox for WhatsApp and other chat channels",
+	"license": "MIT",
+	"homepage": "https://notizy.id",
+	"keywords": [
+		"n8n-community-node-package",
+		"notizy",
+		"whatsapp"
+	],
+	"author": {
+		"name": "Notizy",
+		"email": "support@notizy.id"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/notizy-id/n8n-nodes-notizy.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/NotizyApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Notizy/Notizy.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
